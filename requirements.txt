@@ -1,4 +1,4 @@
-# Tested on Python 3.12/3.13 (Google Colab) 
+# Tested on Python 3.12 and 3.13 (Google Colab) 
 sentence-transformers>=5.1
 scikit-learn>=1.7
 pandas>=2.2
