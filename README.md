@@ -34,9 +34,8 @@ SBERT did better (1 mistake vs 4). But the test set is small (3 questions per co
 
 ## How to run
 In Google Colab:
-1. Upload the notebook.
-2. Upload `UniLex_Questions.csv` and `member_examples.csv` to the same folder.
-3. Click Runtime, then "Restart session and run all". It takes around 2 minutes.
+1. Open the notebook: [Open in Colab](https://colab.research.google.com/github/lamiaans/UniLexNLP/blob/main/UniLex_Comparison_CSV.ipynb)
+2. Click Runtime, then "Run all". The notebook downloads the two csv files from this repo by itself, so nothing needs to be uploaded. It takes around 2 minutes.
 
 On your own computer:
 ```
